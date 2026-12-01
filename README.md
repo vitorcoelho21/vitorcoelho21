@@ -46,6 +46,6 @@ I enjoy turning messy problems into clean, well-documented software.
 
 ## Get in touch
 
-<!-- Add your links here, e.g.: -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE) -->
-Feel free to reach out through GitHub or open an issue on any of my projects!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-coelho-costa-144600276)
+
+Feel free to reach out on LinkedIn or open an issue on any of my projects!
